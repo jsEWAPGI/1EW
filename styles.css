@@ -1,0 +1,43 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    text-align: center;
+}
+
+header{
+    width: 1200px;
+    height: 110px;
+    margin-top: 10px;
+    border: 2px black solid;}
+li{ display: inline;}
+
+main{ 
+    margin: 0 auto;
+    height: 400px;
+    width: 1200px;
+    border: 2px blue solid; 
+    }
+    h2{
+        text-align: center;
+        margin-top: 170px;
+    }
+    section{
+     height: 400px;
+     width: 1200px;
+     border:  red solid;
+    padding-top: 70px;}
+     .caja{
+        height: 150px;
+        width: 300px;
+        margin-left: 70px;
+        margin-bottom: 30px;
+        float: left;
+         border: 2px gray solid;
+        }
+        
+    footer{ 
+    border: 2px black solid;
+    width: 1200px;
+    height: 60px;}
+
+
